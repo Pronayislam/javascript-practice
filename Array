@@ -1,0 +1,7 @@
+var names=new Array(5);
+names[0]="anis" ;
+names[1]="anik" ;
+names[2]="pronay" ;
+names[3]="nur" ;
+names[4]="jahan" ;
+console.log(names[3]);
