@@ -1,0 +1,5 @@
+var names=["anik","pronay","nur","jahan"]
+names.push("sokina");
+console.log(names.length);
+names.pop();
+console.log(names);
